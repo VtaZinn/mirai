@@ -38,6 +38,60 @@ h1 {
   margin-top: 20px;
 }
 
+/* menu hamburguer  */
+
+/* ===== MENU MOBILE ===== */
+.mobile-menu {
+  width: 100%;
+  background-color: #6c969b;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  display: none;
+}
+
+.mobile-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.mobile-logo {
+  color: white;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.mobile-nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+}
+
+.mobile-nav-links li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.mobile-nav-links li a:hover {
+  color: #d9d9d9;
+}
+
+/* ===== Botão Hamburguer ===== */
+.mobile-hamburger {
+  display: none;
+  font-size: 26px;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
 .menu {
   background-color: #6c969b;
   width: 100%;
@@ -579,6 +633,44 @@ h1 {
 
   .miraiLogoBranco {
     width: 80%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    margin-top: 130px;
+  }
+  
+  .menu {
+    display: none;
+  }
+  
+  .mobile-menu {
+    display: block;
+  }
+  
+  .mobile-hamburger {
+    display: block;
+  }
+
+  .mobile-nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #6c969b;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .mobile-nav-links.active {
+    display: flex;
+  }
+
+  .mobile-nav-links li {
+    margin: 10px 0;
   }
 }
 

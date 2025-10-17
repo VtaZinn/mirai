@@ -64,4 +64,13 @@
       produtosExtras.scrollIntoView({ behavior: "smooth" });
     }
   });
+
+  // menu hamburguer 
+
+  const mobileHamburger = document.getElementById('mobile-hamburger');
+  const mobileNavLinks = document.getElementById('mobile-nav-links');
+
+  mobileHamburger.addEventListener('click', () => {
+    mobileNavLinks.classList.toggle('active');
+  });
   
