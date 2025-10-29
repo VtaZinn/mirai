@@ -37,8 +37,8 @@
       btnTopo.style.display = "none";
     }
   });
-
-  btnTopo.addEventListener("click", () => {
+  if(btnTopo){
+      btnTopo.addEventListener("click", () => {
     window.scrollTo({
       top: 0,
       behavior: "smooth"
@@ -47,12 +47,16 @@
   }
 
 
+  }
+
+
   // todos os produtos 
 
    const verMaisBtn = document.getElementById("verMaisBtn");
   const produtosExtras = document.getElementById("produtosExtras");
 
-  verMaisBtn.addEventListener("click", () => {
+  if(verMaisBtn){
+      verMaisBtn.addEventListener("click", () => {
     produtosExtras.classList.toggle("hidden");
 
     // muda o texto do botão
@@ -64,6 +68,7 @@
       produtosExtras.scrollIntoView({ behavior: "smooth" });
     }
   });
+  }
 
   // menu hamburguer 
 
